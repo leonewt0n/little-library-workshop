@@ -40,7 +40,7 @@ pip install -r requirements.txt
 ## Run the app
 
 ```bash
-python run.py
+python3 run.py
 ```
 
 Then open <http://localhost:5001> in your browser. Press `Ctrl+C` to stop the server.
