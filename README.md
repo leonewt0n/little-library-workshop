@@ -30,7 +30,7 @@ You need Python 3.9 or newer.
 git clone https://github.com/<your-username>/little-library.git
 cd little-library
 
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate        # macOS / Linux
 .venv\Scripts\activate           # Windows (Command Prompt)
 
