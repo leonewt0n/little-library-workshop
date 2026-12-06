@@ -43,7 +43,7 @@ pip install -r requirements.txt
 python run.py
 ```
 
-Then open <http://localhost:5000> in your browser. Press `Ctrl+C` to stop the server.
+Then open <http://localhost:5001> in your browser. Press `Ctrl+C` to stop the server.
 
 ## Checking your changes
 
